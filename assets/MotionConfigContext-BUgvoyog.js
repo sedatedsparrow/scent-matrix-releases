@@ -1,0 +1,1 @@
+import{a as e,n}from"./jsx-runtime-DXIY11LY.js";var t=e(n(),1);function r(e){let n=t.useRef(null);return n.current===null&&(n.current=e()),n.current}var i=t.createContext({transformPagePoint:e=>e,isStatic:!1,reducedMotion:`never`});export{r as n,i as t};

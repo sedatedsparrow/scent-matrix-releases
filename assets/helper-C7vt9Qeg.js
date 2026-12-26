@@ -1,0 +1,1 @@
+import{fn as e}from"./page-DSQFIuda.js";var t=0,n=e()(e=>({open:!1,busy:!1,messages:[],show:()=>e({open:!0}),hide:()=>e({open:!1}),reset:()=>e({open:!1,busy:!1,messages:[]}),say:n=>e(e=>({messages:[...e.messages,{...n,id:++t}].slice(-60)})),patch:(t,n)=>e(e=>({messages:e.messages.map(e=>e.id===t?{...e,...n}:e)}))}));export{n as t};
